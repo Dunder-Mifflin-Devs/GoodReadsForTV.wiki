@@ -1,5 +1,5 @@
 # Architectural Decision Records
----
+
 * This is where you will store your Architectural Decision Records. 
 * This (these?) is a living document that will be changed frequently. 
 * Decisions are never removed, but rather overwritten by later decisions that are also documented. 
@@ -7,7 +7,7 @@
 * Eventually there will likely be multiple pages linking to the actual decisions with titles and everything, so we are not dealing with just a singular document.
 
 ## Each ADR needs three components as follows:
----
+
 * Context- Define the need for the decision
 * Decision- Express what decision was made
 * Consequences- Justify the reasoning behind why the decision that was made. Generally this will be the longest section as it will explain the benefits of THIS particular decision over other options. 
