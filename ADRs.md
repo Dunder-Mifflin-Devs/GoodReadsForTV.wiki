@@ -6,7 +6,7 @@
 * If you have come here to find information, you will find the latest version of the information you seek. 
 * Eventually there will likely be multiple pages linking to the actual decisions with titles and everything, so we are not dealing with just a singular document.
 
-## ADR1- Documenting ADRs properly CURRENT:
+## ADR1- Documenting ADRs properly:
 
 * Context- Define the need for the decision
 * Decision- Express what decision was made
@@ -15,7 +15,7 @@
 By not deleting previous decisions, we can reflect on overwritten decisions to figure out why those decisions were ill-advised, so we do not make the same mistake twice. Just understand that mistakes will be made, and that is perfectly fine.
 
 
-## ADR2- Documenting ADRs properly:
+## ADR2- Documenting ADRs properly CURRENT:
 
 * Context- Define the need for the decision
 * Decision- Express what decision was made
