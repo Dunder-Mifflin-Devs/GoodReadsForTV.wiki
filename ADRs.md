@@ -6,7 +6,7 @@
 * If you have come here to find information, you will find the latest version of the information you seek. 
 * Eventually there will likely be multiple pages linking to the actual decisions with titles and everything, so we are not dealing with just a singular document.
 
-## ADR1- Documenting ADRs properly:
+## ADR1- Documenting ADRs properly CURRENT:
 
 * Context- Define the need for the decision
 * Decision- Express what decision was made
