@@ -17,13 +17,20 @@ By not deleting previous decisions, we can reflect on overwritten decisions to f
 
 ## ADR2- Documenting ADRs properly CURRENT:
 
+### Context: 
+
+*Documentation needs to be written in a way that will allow for easy searching and finding the CURRENT decision and managing our changes in a way that is scalable.
+
+### Decision:
+
 * Context- Define the need for the decision
 * Decision- Express what decision was made
 * Consequences- Justify the reasoning behind why the decision that was made. Generally this will be the longest section as it will explain the benefits of THIS particular decision over other options. 
 * The naming convention for ADRs shall be `ADR[number sequential to previous number ADR]- Topic for ADR [current for this topic ? 'CURRENT' : '']`
 * example: `ADR2- Documenting ADRs properly CURRENT`
----
-By not deleting previous decisions, we can reflect on overwritten decisions to figure out why those decisions were ill-advised, so we do not make the same mistake twice. Just understand that mistakes will be made, and that is perfectly fine.
+
+### Consequence: 
+* By not deleting previous decisions, we can reflect on overwritten decisions to figure out why those decisions were ill-advised, so we do not make the same mistake twice. Just understand that mistakes will be made, and that is perfectly fine.
 
 
 
