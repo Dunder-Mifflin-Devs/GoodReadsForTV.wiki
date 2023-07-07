@@ -68,3 +68,20 @@ By emulating IMDB's routing structure, I feel as if our product will most likely
 
 [For further information](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Routing-based-on-IMDB's-routes)
 
+## ADR4- Front End Wire frame CURRENT:
+**Context**: 
+
+Front end created Wire Frame for all pages for MVP in Figma.Located at https://www.figma.com/file/wHzw3jCss1HOq2kDurYruw/GoodReadsforTV-Wireframe?type=whiteboard&node-id=0-1
+
+**Decision**:
+
+-We collaborated and created all pages, modals, links etc. that are needed and put them in the wire frame.
+-Decided on a colour scheme and kept consistent through wire frame
+* Context- 
+-We created similar look for home page, search results, move details etc. to keep a uniform continuity.
+-Modals will be used so we have less pages to create and they are super duper cool.
+
+* Consequences-
+-Keeping with a simple design similar to good reads but not a direct copy will allow users to be able to navigate the site with known modern web conventions like the nav bar being in the same place etc.
+
+
