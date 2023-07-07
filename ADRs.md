@@ -85,3 +85,46 @@ Front end created Wire Frame for all pages for MVP in Figma.Located at https://w
 -Keeping with a simple design similar to good reads but not a direct copy will allow users to be able to navigate the site with known modern web conventions like the nav bar being in the same place etc.
 
 
+
+## ADR5- User Routing CURRENT:
+
+**Context**:
+
+In order to organize our routes to facilitate clear user management, I have researched examples of routing for popular websites and found a boilerplate to use for our app. The intention is to provide an easy to use framework for our project moving forward. Also see Shows Routing ADR (ADR3 at time of writing)
+
+**Decision**:
+
+User registration and login:
+**GET /user/signup** --> Get new user account.
+**GET /user/login** --> Get login page.
+**POST /user/signup** --> Create a new user account.
+**POST /user/login** --> Authenticate user and log in
+
+Profile:
+**GET /user/** --> Get current user info.
+**GET /user/{user_id}** --> Get selected user info.
+**POST /user/logout** --> Authenticate user and log out
+**DELETE /user/delete** --> Delete current user.
+
+Settings:
+**POST /user/settings** --> Update user settings.
+**POST /user/password** --> Update user password.
+
+User advanced password management (resetting and forgotten):
+**GET /user/forgot** --> Get forgot password page
+**GET /user/reset** --> Get reset password page
+**POST /user/forgot** --> create random token, then send user an email with reset link
+**POST /user/reset** --> Get forgot password page
+
+User acc verification:
+**GET /user/verify** --> Get verify email page
+**GET /user/verify/{token}** --> Get verify email page
+
+**Consequences**:
+
+Useing a popular boilerplate for user routes ensures a clear pattern that is self documenting and allows for easy expansion. 
+
+research links
+
+This boilerplate served as an example of many routes (in app.js): https://github.com/sahat/hackathon-starter/tree/master
+As well as our familar binary uplaod boom (routes folder): https://github.com/100devs/binary-upload-boom/tree/main
