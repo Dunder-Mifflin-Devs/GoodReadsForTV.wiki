@@ -127,4 +127,5 @@ Useing a popular boilerplate for user routes ensures a clear pattern that is sel
 research links
 
 This boilerplate served as an example of many routes (in app.js): https://github.com/sahat/hackathon-starter/tree/master
+
 As well as our familar binary uplaod boom (routes folder): https://github.com/100devs/binary-upload-boom/tree/main
