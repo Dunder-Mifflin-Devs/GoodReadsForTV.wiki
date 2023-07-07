@@ -95,30 +95,50 @@ In order to organize our routes to facilitate clear user management, I have rese
 **Decision**:
 
 User registration and login:
+
 **GET /user/signup** --> Get new user account.
+
 **GET /user/login** --> Get login page.
+
 **POST /user/signup** --> Create a new user account.
+
 **POST /user/login** --> Authenticate user and log in
 
+
 Profile:
+
 **GET /user/** --> Get current user info.
+
 **GET /user/{user_id}** --> Get selected user info.
+
 **POST /user/logout** --> Authenticate user and log out
+
 **DELETE /user/delete** --> Delete current user.
 
+
 Settings:
+
 **POST /user/settings** --> Update user settings.
+
 **POST /user/password** --> Update user password.
 
 User advanced password management (resetting and forgotten):
+
 **GET /user/forgot** --> Get forgot password page
+
 **GET /user/reset** --> Get reset password page
+
 **POST /user/forgot** --> create random token, then send user an email with reset link
+
 **POST /user/reset** --> Get forgot password page
 
+
 User acc verification:
+
 **GET /user/verify** --> Get verify email page
+
 **GET /user/verify/{token}** --> Get verify email page
+
 
 **Consequences**:
 
