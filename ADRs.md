@@ -8,31 +8,31 @@
 
 ## ADR1- Documenting ADRs properly:
 
-* Context- Define the need for the decision
-* Decision- Express what decision was made
-* Consequences- Justify the reasoning behind why the decision that was made. Generally this will be the longest section as it will explain the benefits of THIS particular decision over other options. 
+* **Context**- Define the need for the decision
+* **Decision**- Express what decision was made
+* **Consequences**- Justify the reasoning behind why the decision that was made. Generally this will be the longest section as it will explain the benefits of THIS particular decision over other options. 
 ---
 By not deleting previous decisions, we can reflect on overwritten decisions to figure out why those decisions were ill-advised, so we do not make the same mistake twice. Just understand that mistakes will be made, and that is perfectly fine.
 
 
 ## ADR2- Documenting ADRs properly CURRENT:
 
-Context: 
+**Context**: 
 *Documentation needs to be written in a way that will allow for easy searching and finding the CURRENT decision and managing our changes in a way that is scalable.
 
-Decision:
+**Decision**:
 * Context- Define the need for the decision
 * Decision- Express what decision was made
 * Consequences- Justify the reasoning behind why the decision that was made. Generally this will be the longest section as it will explain the benefits of THIS particular decision over other options. 
 * The naming convention for ADRs shall be `ADR[number sequential to previous number ADR]- Topic for ADR [current for this topic ? 'CURRENT' : '']`
 * example: `ADR2- Documenting ADRs properly CURRENT`
 
-Consequence: 
+**Consequence**: 
 * By not deleting previous decisions, we can reflect on overwritten decisions to figure out why those decisions were ill-advised, so we do not make the same mistake twice. Just understand that mistakes will be made, and that is perfectly fine.
 
 ## ADR3 - Shows Routing CURRENT:
 
-Context
+**Context**
 
 In order to interface with a third-party API to display information about shows, including title, episode, and images, I have researched how both GoodReads and IMDB have provided their routing. ChatGPT was a shortcut to finding the information for these very early choices. The intention was to propose the routing for displaying the data retrieved from our third-party API, which has yet to be determined. 
 
@@ -40,7 +40,7 @@ However, there are elements of this proposed routing structure that correspond t
 
 The story prompting the research into show routing: [GRFTBE-5](https://dundermifflindevs.atlassian.net/browse/GRFTBE-5)
 
-Decision
+**Decision**
 Search:
 **/search/index** --> Search for TV shows and episodes by title, keyword, genre, etc.    
 **/title/{show_id}** --> Get informational page for a show by show ID.    
@@ -59,6 +59,8 @@ Get Trending:
 **/trending/{show_id}/{trending_name}** --> Get the hottest episodes of a specific show by show ID.   
 
 ---
-Consequences
+**Consequences**
 By emulating IMDB's routing structure, I feel as if our product will most likely mirror the schema of the API we choose to incorporate for internally retrieving show information. Most of these routes are specific to displaying the data that we fetch from the third-party API. As such, these currently are considered client-facing routes, and the routes are semantically appropriate for displaying the data regarding titles.
+
+[For further information](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Routing-based-on-IMDB's-routes)
 
