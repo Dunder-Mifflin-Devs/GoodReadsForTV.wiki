@@ -30,7 +30,7 @@ By not deleting previous decisions, we can reflect on overwritten decisions to f
 **Consequence**: 
 * By not deleting previous decisions, we can reflect on overwritten decisions to figure out why those decisions were ill-advised, so we do not make the same mistake twice. Just understand that mistakes will be made, and that is perfectly fine.
 
-## ADR3 - Shows Routing CURRENT:
+## ADR3- Shows Routing CURRENT:
 
 **Context**
 
