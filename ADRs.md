@@ -135,6 +135,7 @@ As well as our familiar binary upload boom (routes folder): https://github.com/1
 In the development of the GoodReadsForTV app, it is necessary to identify the required pages for the Minimum Viable Product (MVP). These pages will serve as the foundation for the app's functionality and user experience. By defining the required pages, we can proceed with creating wireframes and designing the layout for each page.
 
 **Decision**:
+
 After careful consideration, the following required pages have been identified for the MVP of the GoodReadsForTV app:
 
 * Home Page: This page will serve as the landing page for the app, providing an overview of featured movies and categories. Users will be able to navigate to other sections of the app from here.
