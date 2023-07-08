@@ -150,7 +150,7 @@ After careful consideration, the following required pages have been identified f
 
 * The decision to include these required pages for the MVP allows us to move forward with the development process. With a clear understanding of the pages we need, we can now proceed to create wireframes and design the layout for each page. By establishing these core pages, we can focus on implementing their functionality and creating an engaging user experience for the GoodReadsForTV app.
 
-## ADR7- Horizontal vs Vertical Coding Pattern:
+## ADR7- Horizontal vs Vertical Coding Pattern CURRENT:
 
 **Context**: 
 
