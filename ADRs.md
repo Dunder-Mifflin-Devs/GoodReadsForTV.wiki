@@ -126,4 +126,25 @@ Useing a popular boilerplate for user routes ensures a clear pattern that is sel
 
 research links:  
 This boilerplate served as an example of many routes (in app.js): https://github.com/sahat/hackathon-starter/tree/master  
-As well as our familar binary uplaod boom (routes folder): https://github.com/100devs/binary-upload-boom/tree/main
+As well as our familiar binary upload boom (routes folder): https://github.com/100devs/binary-upload-boom/tree/main
+
+## ADR6- Required Pages for MVP CURRENT:
+
+**Context**: 
+
+In the development of the GoodReadsForTV app, it is necessary to identify the required pages for the Minimum Viable Product (MVP). These pages will serve as the foundation for the app's functionality and user experience. By defining the required pages, we can proceed with creating wireframes and designing the layout for each page.
+
+**Decision**:
+After careful consideration, the following required pages have been identified for the MVP of the GoodReadsForTV app:
+
+* Home Page: This page will serve as the landing page for the app, providing an overview of featured movies and categories. Users will be able to navigate to other sections of the app from here.
+
+* Profile Page (Only Available after Log In): This page will allow users to view and manage their personal information, preferences, and past activities. It will only be accessible to users who have logged into their accounts.
+
+* Movie Detail Page: This page will display detailed information about a specific movie, including its synopsis, ratings, cast and crew, and related recommendations.
+
+* Category Page & Search Result Page (Combined): This page will serve as both the category page and the search result page. Users will be able to browse movies based on categories or perform searches to find specific movies. The page will display a list of movies matching the selected category or search query.
+
+**Consequence**: 
+
+* The decision to include these required pages for the MVP allows us to move forward with the development process. With a clear understanding of the pages we need, we can now proceed to create wireframes and design the layout for each page. By establishing these core pages, we can focus on implementing their functionality and creating an engaging user experience for the GoodReadsForTV app.
