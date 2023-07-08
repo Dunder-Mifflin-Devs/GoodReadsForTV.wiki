@@ -149,3 +149,23 @@ After careful consideration, the following required pages have been identified f
 **Consequence**: 
 
 * The decision to include these required pages for the MVP allows us to move forward with the development process. With a clear understanding of the pages we need, we can now proceed to create wireframes and design the layout for each page. By establishing these core pages, we can focus on implementing their functionality and creating an engaging user experience for the GoodReadsForTV app.
+
+## ADR7- Horizontal vs Vertical Coding Pattern:
+
+**Context**: 
+
+In order for the team to work efficiently and in an organized manner, we need to decide on a coding pattern that will be best for the team. I have researched the advantages and disadvantages of a horizontal coding pattern vs a vertical coding pattern, along with examples of each coding pattern to come to a decision.
+
+**Decision**:
+
+I have determined a vertical coding pattern would be the best fit for our project and team.
+
+**Consequences**:
+
+A horizontal coding pattern organizes code by features and functionalities, while a vertical pattern organizes code by layers or components such as a UI layer, business logic layer, and data layer. Since our two teams consist of a frontend team and a backend team, I believe a vertical coding pattern fits best. 
+
+The vertical coding pattern encourages separation of concerns, allowing the frontend team to work separately on the UI layer (views), while the backend team can work separately on the business logic (controllers) and data layers (models). This allows for parallel development while each team can focus on their respective components resulting in better efficiency, unlike in a horizontal pattern where each developer may need to have a deeper understanding of both sides of a component, or teams would need to keep very close and tight communication with each other.
+
+A vertical coding pattern also allows for code reusability. Backend features or APIs can be used by multiple frontend components, resulting in less repetition and redundancy in the codebase.
+
+However, there are a few disadvantages to the vertical coding pattern. For larger projects, the codebase can be difficult to maintain and understand since all the code is in one place. Also, there would be less scalability, as adding new features can affect existing code. While these cons are a valid concern, I believe the pros to using a vertical coding pattern outweigh the cons, especially for a project and development team of our size.
