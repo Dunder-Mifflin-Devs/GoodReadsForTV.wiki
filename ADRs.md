@@ -22,6 +22,7 @@ By not deleting previous decisions, we can reflect on overwritten decisions to f
 * Documentation needs to be written in a way that will allow for easy searching and finding the CURRENT decision and managing our changes in a way that is scalable.
 
 **Decision**:
+![image](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/assets/102768499/6e097d65-47bb-4ce7-9e1d-44d8dab601fc)
 
 * Context- Define the need for the decision
 * Decision- Express what decision was made
