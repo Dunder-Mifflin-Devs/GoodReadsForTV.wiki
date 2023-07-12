@@ -169,3 +169,18 @@ The vertical coding pattern encourages separation of concerns, allowing the fron
 A vertical coding pattern also allows for code reusability. Backend features or APIs can be used by multiple frontend components, resulting in less repetition and redundancy in the codebase.
 
 However, there are a few disadvantages to the vertical coding pattern. For larger projects, the codebase can be difficult to maintain and understand since all the code is in one place. Also, there would be less scalability, as adding new features can affect existing code. While these cons are a valid concern, I believe the pros to using a vertical coding pattern outweigh the cons, especially for a project and development team of our size.
+
+## ADR8- Naming convention- github branches CURRENT:
+
+**Context**: 
+We need to use a naming convention for our Github branches
+
+**Decision**:
+
+Naming will be as follows: 
+* Start with the full story number (e.g. GFRTFE-12, GFRTBE-12)
+* Follow with a valid short description of what the branch is modifying (e.g. Adding-Tailwind-to-Project)
+* End result should look something like- `GFRTFE-12-Adding-Tailwind-to-Project`
+
+**Consequences**:
+In order to ensure finding what branches are related to what stories, we need to name out branches in a way that utilizes a naming convention.
