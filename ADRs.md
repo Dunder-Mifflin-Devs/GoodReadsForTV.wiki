@@ -194,5 +194,7 @@ It is important to decide on a development approach to ensure we have the best d
 After consideration, we should go for a microservice approach. Due the modular nature of the approach it will be easier to designate tasks. Plus, if my thoughts be correct, this application has potential to be a large user base and be feature rich in comparison to our MVP so scalability would be the optimal goal. Also modularity would match with the principal of abstraction, where we can work on individual things without being to detrimental to other parts of the project.
 
 **Consequences**:
-By using a micro service framework we will be building an application onto which we can bolt new feature without having to make massive changes to the primary code. This will make coding more efficient and allow us to scale the application quickly as needed
+By using a micro service framework we will be building an application onto which we can bolt new feature without having to make massive changes to the primary code. This will make coding more efficient and allow us to scale the application quickly as needed.
+
+[Further information](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Micro-service-Pros-&-Cons)
 
