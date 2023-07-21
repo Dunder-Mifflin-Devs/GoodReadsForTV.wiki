@@ -201,3 +201,20 @@ By using a micro service framework we will be building an application onto which
 
 [Further information](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Micro-service-Pros-&-Cons)
 
+_____
+
+## ADR10- Modal Usage 
+
+* **Context**- 
+
+We will be using modals for focusing users attention to crucial pieces of information and needed prompt inputs. We needed to choose using a new html tag Dialog vs traditional modal usage. Also looking for a react framework for modals.
+
+* **Decision**- 
+
+We will use traditional way of creating modals in react and tailwind. There will not be any react framework or component library used.
+
+* **Consequences**- 
+
+As there is a lot more documentation, examples and being  the standard for a long time, we will not be using dialog HTML element. No use in re-creating the wheel in this project.
+As for a react component library this is not needed because we can create a react component with tailwind in a few easy setup steps to handle modals, forms, videos etc. We can style is ourselves with Tailwind and not need to worry about any issues with a third party component libraries.
+
