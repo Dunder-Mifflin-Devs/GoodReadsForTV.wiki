@@ -234,3 +234,25 @@ Other formats add needless complexity for minimal gain, and would slow down our 
 
 [Further information](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Database-Selection-additional-info
 )
+
+## ADR12 - Testing Suite
+
+**Context**: 
+
+In building our app, testing is a critical aspect to ensure the reliability and stability of our React components. Without a proper testing suite, it becomes challenging to validate the correctness of our code and identify potential issues or bugs. Hence, we need a robust testing framework that seamlessly integrates with React and provides a wide range of features to streamline our testing process.
+
+**Decision**:
+
+After careful consideration and evaluation of various testing suites available for React, we have decided to use Jest in combination with React Testing Library as our preferred testing suite.
+
+**Consequence**:
+
+There are several reasons why Jest with React Testing Library is the best testing suite for React:
+
+* Jest is a natural fit for testing React applications because it is well-maintained and actively updated by the React team, ensuring compatibility and optimal performance with React. React Testing Library is also designed specifically for testing React components, making the two libraries work seamlessly together.
+
+* Jest's simple setup and configuration, combined with the intuitive nature of React Testing Library, make it beginner-friendly. Our team can quickly get started with testing without spending excessive time on setup.
+
+* React Testing Library encourages testing from a user's perspective, focusing on how the components are used and interacted with by users. This approach leads to more meaningful tests that reflect real-world scenarios.
+
+By combining Jest with React Testing Library, we gain the advantages of both a powerful testing framework and a user-centric approach, allowing us to thoroughly test our components while maintaining test readability and efficiency.
