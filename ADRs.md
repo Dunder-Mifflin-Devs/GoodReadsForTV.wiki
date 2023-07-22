@@ -231,3 +231,6 @@ We will use a single instance of MongoDB for our database.
 **Consequences**:
 
 Other formats add needless complexity for minimal gain, and would slow down our development process. MongoDB is most familiar to most of our devs, and remains one of the most popular database systems in the world. It is proven to be easy to work with, secure and scalable, and will make our application stronger for its inclusion.
+
+[Further information](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Database-Selection-additional-info
+)
