@@ -218,3 +218,16 @@ We will use traditional way of creating modals in react and tailwind. There will
 As there is a lot more documentation, examples and being  the standard for a long time, we will not be using dialog HTML element. No use in re-creating the wheel in this project.
 As for a react component library this is not needed because we can create a react component with tailwind in a few easy setup steps to handle modals, forms, videos etc. We can style is ourselves with Tailwind and not need to worry about any issues with a third party component libraries.
 
+## ADR11- Database selection 
+
+**Context**:
+
+We need to decide on a database structure to provide a place to store our application’s data. Which database we choose can influence ease of use, scalability and performance of our application.
+
+**Decision**:
+
+We will use a single instance of MongoDB for our database. 
+
+**Consequences**:
+
+Other formats add needless complexity for minimal gain, and would slow down our development process. MongoDB is most familiar to most of our devs, and remains one of the most popular database systems in the world. It is proven to be easy to work with, secure and scalable, and will make our application stronger for its inclusion.
