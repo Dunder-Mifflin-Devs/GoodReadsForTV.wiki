@@ -257,7 +257,7 @@ There are several reasons why Jest with React Testing Library is the best testin
 
 By combining Jest with React Testing Library, we gain the advantages of both a powerful testing framework and a user-centric approach, allowing us to thoroughly test our components while maintaining test readability and efficiency.
 
-## ~~ADR13- Back End & Front End Meeting~~:
+## ADR13- Back End & Front End Meeting:
 
 * **Context**- 
 Need for touching base with both teams to check status and figure out status and align teams. 
