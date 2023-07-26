@@ -256,3 +256,16 @@ There are several reasons why Jest with React Testing Library is the best testin
 * React Testing Library encourages testing from a user's perspective, focusing on how the components are used and interacted with by users. This approach leads to more meaningful tests that reflect real-world scenarios.
 
 By combining Jest with React Testing Library, we gain the advantages of both a powerful testing framework and a user-centric approach, allowing us to thoroughly test our components while maintaining test readability and efficiency.
+
+## ~~ADR13- Back End & Front End Meeting~~:
+
+* **Context**- 
+Need for touching base with both teams to check status and figure out status and align teams. 
+
+* **Decision**- 
+BE confirmed that they will be building and API that we can call on front end to retrieve all data. This API can be it's own thing in the future which others can use. For now it will be limited to our project. 
+MongoDB will be used as the database.
+User Schema is almost done and Movie schema is being worked on. BE is about 2 sprints out from coding due to the up front ADR type work.
+Both teams decided on separating the FE site and the BE API into two different locations, this way we can flesh out the API for other uses down the road. 
+
+* **Consequences**- FE was updated and we can now have a better idea of what to put in as placeholders etc. Communicated this information team and how they can communicate questions by just posting them in the #dunder mifflin chat
