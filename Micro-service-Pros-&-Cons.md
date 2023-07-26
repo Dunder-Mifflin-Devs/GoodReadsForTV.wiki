@@ -1,3 +1,5 @@
+Pros:
+
 1. Scalability: Microservices allow for independent scaling of different components of an application. You can scale individual services based on their specific needs, rather than scaling the entire application. This provides flexibility and efficiency in resource utilization.
 
 2. Modularity and Maintainability: Microservices promote a modular architecture, where each service focuses on a specific business functionality. This makes it easier to understand, develop, test, and maintain individual services. Changes or updates to one service have minimal impact on others, enabling faster iterations and deployments.
