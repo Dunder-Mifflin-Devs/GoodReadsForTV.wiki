@@ -235,7 +235,7 @@ Other formats add needless complexity for minimal gain, and would slow down our 
 [Further information](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Database-Selection-additional-info
 )
 
-## ADR12 - Testing Suite
+## ADR12 -Front-End Testing Suite
 
 **Context**: 
 
@@ -266,3 +266,26 @@ Need for touching base with both teams to check status and figure out status and
 BE confirmed that they will be building an API that we can call on the FE to retrieve all data. This API can be it's own thing in the future which others can use. For now it will be limited to our project. MongoDB will be used as the database. User Schema is almost done and Movie schema is being worked on. BE is about 2 sprints out from coding due to the up front ADR type work. Both teams decided on separating the FE site and the BE API into two different locations, this way we can flesh out the API for other uses down the road. 
 
 * **Consequences**- FE was updated and we can now have a better idea of what to put in as placeholders etc. Communicated this information team and how they can communicate questions by just posting them in the #dunder mifflin chat
+
+## ADR14 - Back-End Testing Suite
+
+* **Context**- 
+For back-end development three major areas of testing are: 
+       * Unit testing- Testing individual units or components of the backend code in isolation to ensure they function correctly.
+       * Integration Testing- Verifying that different backend modules and services work together correctly.
+       * API testing- Ensure that API endpoints respond appropriately to different requests and handle errors gracefully.
+
+WE aspire to 100% coverage.
+
+* **Decision**- 
+For the Unit testing, Jest will be used. 
+
+For both Integration testing and API testing postman will be used. Postman provides a user-friendly graphical interface, making it easy for testers and developers to create and run API tests without extensive coding knowledge. It supports various request types (GET, POST, PUT, DELETE, etc.) and allows us to set custom headers, parameters, and body data for flexible testing scenarios. Postman offers built-in test assertions, enabling us to verify the response data, status codes, and headers, ensuring the correctness of our APIs.
+
+* **Consequences**- 
+
+Jest provides a simple and intuitive syntax for writing test cases, making it easier for developers to write and maintain tests. It has excellent support for asynchronous code, which is essential for testing asynchronous backend operations. Jest offers built-in code coverage reports, helping us monitor our test coverage and identify areas that require more testing. But most of us are unfamiliar with it's usage and implementation so there will be a bit of a learning curve.
+ 
+Postman provides a user-friendly graphical interface, making it easy for testers and developers to create and run API tests without extensive coding knowledge. It supports various request types (GET, POST, PUT, DELETE, etc.) and allows us to set custom headers, parameters, and body data for flexible testing scenarios. Postman offers built-in test assertions, enabling us to verify the response data, status codes, and headers, ensuring the correctness of our APIs. We are all familiar, at least surface level, with the usage of Postman so the learning might not be as steep but for maybe the more complex use cases.
+
+For the future, Stress testing will be vital as the site grows. For that I propose Locust, an open source python based scripting approach that allows users to define custom scenarios and user behaviors to better mimic real world traffic.
