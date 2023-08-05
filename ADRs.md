@@ -297,3 +297,19 @@ For the future, Stress testing will be vital as the site grows. For that I propo
 * **Decision**- After considering and testing TVMaze, OMDB, TMDB, and TraktAPI I have chosen OMDB. 
 
 * **Consequences**- I decided on it because of its ease of use, completeness of information, inclusion of both TV and movies, cost, and inclusion of MPAA ratings. While TVMaze had a more complete set of data, the team decided that MPAA ratings are important to include and having a single access API will make the workflow easier. It notably does not include show times. But the other info included ranked higher. And while TVMaze had a more complete data set, no MPAA ratings disqualifies it for now.
+
+## ADR16- Authentication and authorization method CURRENT
+
+**Context**:
+
+We need to decide on a model for authentication and authorization to make our application secure, and protect our user’s data.
+
+**Decision**:
+
+We will use Passport with both a local strategy for a plain username and password, as well as Google OAuth 2.0. 
+
+**Consequences**:
+
+Other authentication and authorization models exist, but Passport remains the best use case for our application. Many popular alternatives today are third party services instead of libraries that we can run on our server. While they often boast a generous free tier, eventually they scale up to becoming a paid service, which is something we want to avoid for our application. Of the alternatives that are a library, passport remains the most popular in use with our tech stack.
+
+Using a library and building the authentication and authorization logic within our application helps us build experience and understanding. Using both a local strategy as well as Google OAuth 2.0 lets us get the benefits of both building the back end logic ourselves, as well as allowing our users the ease of use of using a google account. 
