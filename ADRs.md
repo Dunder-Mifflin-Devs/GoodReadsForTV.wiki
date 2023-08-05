@@ -316,19 +316,18 @@ Using a library and building the authentication and authorization logic within o
 
 ## ADR17 - Formatting Module
 
-* **Context**:
-Enforcing a format guide would make working together as a group easier because everyone would follow the same coding styles.
+**Context**:
 
-* **Decision**:
-We decided to explore using Prettier and/or ESLint as possible solutions.
+* Enforcing a format guide would make working together as a group easier because everyone would follow the same coding styles.
 
-After installing both, I found that Prettier is lighter weight and easier to use. It focuses more on smaller syntax changes, such as double quotes vs single quotes.
+**Decision**:
 
-On the other hand, ESLint is a more opinionated formatter that enforces best practices. For example, it'll throw an error if unused variables are declared or React PropTypes aren't utilized.
+* Prettier is a great, light-weight code formatter. In addition, a custom config was included to help mimic AirBnB's style guide.
+* To use Prettier, install the addon in VSCode and press `ctrl` + `f`.
 
-Both can be customized. However, because it is more opinionated, I felt that ESLint would have taken too much time for everyone to configure and learn. It's a great tool, but out of the scope of this project.
+**Consequence**: 
 
-To use Prettier, install the addon in VSCode and press `ctrl` + `f`. A custom config was included to help mimic AirBnB's style guide, but the addon can be used without it and just apply default settings.
-
-* **Consequences**:
-Prettier only enforces formatting, and does so without changing the function of the code. As a result, there's very little risk.
+* We decided to explore using Prettier and/or ESLint as possible solutions.
+* After installing both, I found that Prettier is lighter weight and easier to use. It focuses more on smaller syntax changes, such as double quotes vs single quotes.
+* On the other hand, ESLint is a more opinionated formatter that enforces best practices. For example, it'll throw an error if unused variables are declared or React PropTypes aren't utilized.
+* Both can be customized. However, because it is more opinionated, I felt that ESLint would have taken too much time for everyone to configure and learn. It's a great tool, but out of the scope of this project.
