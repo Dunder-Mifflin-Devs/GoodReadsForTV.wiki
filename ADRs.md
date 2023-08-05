@@ -314,7 +314,7 @@ Other authentication and authorization models exist, but Passport remains the be
 
 Using a library and building the authentication and authorization logic within our application helps us build experience and understanding. Using both a local strategy as well as Google OAuth 2.0 lets us get the benefits of both building the back end logic ourselves, as well as allowing our users the ease of use of using a google account. 
 
-## ADR17 - Formatting Module
+## ADR17 - Formatting Module CURRENT
 
 **Context**:
 
@@ -325,7 +325,7 @@ Using a library and building the authentication and authorization logic within o
 * Prettier is a great, light-weight code formatter. In addition, a custom config was included to help mimic AirBnB's style guide.
 * To use Prettier, install the addon in VSCode and press `ctrl` + `f`.
 
-**Consequence**: 
+**Consequence**:
 
 * We decided to explore using Prettier and/or ESLint as possible solutions.
 * After installing both, I found that Prettier is lighter weight and easier to use. It focuses more on smaller syntax changes, such as double quotes vs single quotes.
