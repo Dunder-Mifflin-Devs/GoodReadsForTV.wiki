@@ -290,7 +290,7 @@ Postman provides a user-friendly graphical interface, making it easy for testers
 
 For the future, Stress testing will be vital as the site grows. For that I propose Locust, an open source python based scripting approach that allows users to define custom scenarios and user behaviors to better mimic real world traffic.
 
-## ADR1 15 - Backend API choice:
+## ADR15 - Backend API choice:
 
 * **Context**- An API for a database of shows containing easily accessible info that is cost-effective and complete with MPAA ratings, images, and show times.
 
@@ -313,3 +313,22 @@ We will use Passport with both a local strategy for a plain username and passwor
 Other authentication and authorization models exist, but Passport remains the best use case for our application. Many popular alternatives today are third party services instead of libraries that we can run on our server. While they often boast a generous free tier, eventually they scale up to becoming a paid service, which is something we want to avoid for our application. Of the alternatives that are a library, passport remains the most popular in use with our tech stack.
 
 Using a library and building the authentication and authorization logic within our application helps us build experience and understanding. Using both a local strategy as well as Google OAuth 2.0 lets us get the benefits of both building the back end logic ourselves, as well as allowing our users the ease of use of using a google account. 
+
+## ADR17 - Formatting Module
+
+* **Context**:
+Enforcing a format guide would make working together as a group easier because everyone would follow the same coding styles.
+
+* **Decision**:
+We decided to explore using Prettier and/or ESLint as possible solutions.
+
+After installing both, I found that Prettier is lighter weight and easier to use. It focuses more on smaller syntax changes, such as double quotes vs single quotes.
+
+On the other hand, ESLint is a more opinionated formatter that enforces best practices. For example, it'll throw an error if unused variables are declared or React PropTypes aren't utilized.
+
+Both can be customized. However, because it is more opinionated, I felt that ESLint would have taken too much time for everyone to configure and learn. It's a great tool, but out of the scope of this project.
+
+To use Prettier, install the addon in VSCode and press `ctrl` + `f`. A custom config was included to help mimic AirBnB's style guide, but the addon can be used without it and just apply default settings.
+
+* **Consequences**:
+Prettier only enforces formatting, and does so without changing the function of the code. As a result, there's very little risk.
