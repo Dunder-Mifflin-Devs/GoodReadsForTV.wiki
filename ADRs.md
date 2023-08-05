@@ -289,3 +289,11 @@ Jest provides a simple and intuitive syntax for writing test cases, making it ea
 Postman provides a user-friendly graphical interface, making it easy for testers and developers to create and run API tests without extensive coding knowledge. It supports various request types (GET, POST, PUT, DELETE, etc.) and allows us to set custom headers, parameters, and body data for flexible testing scenarios. Postman offers built-in test assertions, enabling us to verify the response data, status codes, and headers, ensuring the correctness of our APIs. We are all familiar, at least surface level, with the usage of Postman so the learning might not be as steep but for maybe the more complex use cases.
 
 For the future, Stress testing will be vital as the site grows. For that I propose Locust, an open source python based scripting approach that allows users to define custom scenarios and user behaviors to better mimic real world traffic.
+
+## ADR1 15 - Backend API choice:
+
+* **Context**- An API for a database of shows containing easily accessible info that is cost-effective and complete with MPAA ratings, images, and show times.
+
+* **Decision**- After considering and testing TVMaze, OMDB, TMDB, and TraktAPI I have chosen OMDB. 
+
+* **Consequences**- I decided on it because of its ease of use, completeness of information, inclusion of both TV and movies, cost, and inclusion of MPAA ratings. While TVMaze had a more complete set of data, the team decided that MPAA ratings are important to include and having a single access API will make the workflow easier. It notably does not include show times. But the other info included ranked higher. And while TVMaze had a more complete data set, no MPAA ratings disqualifies it for now.
