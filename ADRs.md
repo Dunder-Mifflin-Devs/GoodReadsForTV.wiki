@@ -335,9 +335,11 @@ Using a library and building the authentication and authorization logic within o
 ## ADR18 - User and User Profile Schemas in Mongoose/MongoDB - CURRENT
 
 **Context**
+
 In the context of developing a web application that requires user management and user profile functionality, we need to design the data schema to store user-related information in a MongoDB database. The application will be built using Node.js and utilize the Mongoose library for Object-Document Mapping (ODM) to interact with the MongoDB database. For further information, see issue [GRFTBE-11](https://dundermifflindevs.atlassian.net/browse/GRFTBE-11)
 
 **Decision**
+
 We will use two separate MongoDB schemas named "UserID" and "UserProfile" to store user data and user profile data, respectively.
 
 *Modularity*: By separating user data and user profile data into different schemas, we ensure modularity and maintainability in the data structure. This allows us to extend and modify the user profile data independently of the core user data if requirements change. It will make it faster to login, as it will be fetching a smaller data set.
@@ -356,4 +358,6 @@ The heavily notated ERD:
 *Scalability*: The schema design, based on UUIDs for various entities such as "Genre," "Show," and "Movie," facilitates scalability, as UUIDs are unique across distributed systems.
 
 **Consequences**
+
+
 The chosen architectural decision of using separate "UserID" and "UserProfile" schemas in MongoDB provides a robust foundation for user management and user profile functionalities in our web application. This design ensures data consistency, flexibility, and scalability, allowing us to easily adapt to future changes and feature additions. Additionally, it promotes modularity and maintainability, enabling the development team to work efficiently on different aspects of the user-related data. However, it requires careful consideration when querying and updating data to maintain the integrity of relationships between the two schemas. Regular schema reviews and updates are essential to keep the data model aligned with the evolving requirements of the application.
