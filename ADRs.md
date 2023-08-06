@@ -323,7 +323,7 @@ Using a library and building the authentication and authorization logic within o
 **Decision**:
 
 * Prettier is a great, light-weight code formatter. In addition, a custom config was included to help mimic AirBnB's style guide.
-* To use Prettier, install the addon in VSCode and press `ctrl` + `f`.
+* To use Prettier, install the addon in VSCode and press `shift` + `alt` + `f`.
 
 **Consequence**:
 
