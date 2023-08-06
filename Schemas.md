@@ -1,6 +1,6 @@
 Below are the schemas for the user login (light for quick loading) and additional profile information.
 
-`import mongoose from 'mongoose';
+```import mongoose from 'mongoose';
 const { Schema } = mongoose;
 
 const UserID = new Schema({
@@ -91,4 +91,4 @@ const UserProfile = new Schema({
   userFriends: {
     type: Array, // Array of UUID strings of other users
   },
-});`
+});```
