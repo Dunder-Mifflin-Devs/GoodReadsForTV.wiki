@@ -65,7 +65,7 @@ const UserProfile = new Schema({
     required: false,
   },
   userTags: {
-    type: Array, // Array of User-defined tags/shelves by which they can additionally organize their viewed items
+    type: Array, // Array of Objects containing User-defined tags/shelves by which they can additionally organize their viewed items
     ref: "UserTag",
   },
   watchedSeries: {
@@ -91,4 +91,4 @@ const UserProfile = new Schema({
   userFriends: {
     type: Array, // Array of UUID strings of other users
   },
-});```
+});
