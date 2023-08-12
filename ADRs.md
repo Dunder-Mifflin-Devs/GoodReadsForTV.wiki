@@ -298,6 +298,8 @@ For the future, Stress testing will be vital as the site grows. For that I propo
 
 * **Consequences**- I decided on it because of its ease of use, completeness of information, inclusion of both TV and movies, cost, and inclusion of MPAA ratings. While TVMaze had a more complete set of data, the team decided that MPAA ratings are important to include and having a single access API will make the workflow easier. It notably does not include show times. But the other info included ranked higher. And while TVMaze had a more complete data set, no MPAA ratings disqualifies it for now.
 
+[API comparisons](https://inky-clove-3a9.notion.site/5a77ae62f965408fb991ba969baab148?v=a322dde1824947bebca14f0714f28218)
+
 ## ADR16- Authentication and authorization method CURRENT
 
 **Context**:
