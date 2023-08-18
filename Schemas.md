@@ -165,8 +165,9 @@ changes from old schema:
 * changed schema names to User and Profile for clarity 
 * changed schema names to singular to follow mongoose syntax
 
----
 Schema from before 8/18/23 documented for posterity
+
+---
 
 Below are the schemas for the user login (light for quick loading) and additional profile information.
 
