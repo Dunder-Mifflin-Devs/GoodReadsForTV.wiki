@@ -334,7 +334,7 @@ Using a library and building the authentication and authorization logic within o
 * On the other hand, ESLint is a more opinionated formatter that enforces best practices. For example, it'll throw an error if unused variables are declared or React PropTypes aren't utilized.
 * Both can be customized. However, because it is more opinionated, I felt that ESLint would have taken too much time for everyone to configure and learn. It's a great tool, but out of the scope of this project.
 
-## ADR18 - User and User Profile Schemas in Mongoose/MongoDB - CURRENT
+## ~~ADR18 - User and User Profile Schemas in Mongoose/MongoDB~~
 
 **Context**
 
@@ -468,3 +468,30 @@ Can be used for creating editorial content related to media.
 
 **Consequences**
 The services I have chosen should enable us to spin our MVP up very quickly, but also gives up room to break them up further.
+
+## ADR20 - User, Profile, Series, Episodes and Reviews Schemas in Mongoose/MongoDB - CURRENT
+
+**Context**
+
+In order to build our application, we need a database structure. This ADR documents the schema for the User, Profile, Series, Episodes and Reviews as we are using them in Mongoose / MongoDB. For further context please see [ADR 18](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/ADRs#adr18---user-and-user-profile-schemas-in-mongoosemongodb---current)
+
+**Decision**
+
+We will use two separate MongoDB schemas named "User" and "Profile" to store user data and user profile data, respectively. We will use a “Series” and “Episode” schema to store information on the media our app is based on, and a “Review” schema to link users to the media and collect their ratings and text reviews.
+
+*Modularity*: By separating user data and user profile data into different schemas, we ensure modularity and maintainability in the data structure. This allows us to extend and modify the user profile data independently of the core user data if requirements change. It will make it faster to login, as it will be fetching a smaller data set.
+
+*Normalization*: Storing user profile data in a separate schema with references to the "User" schema via User._id (using mongoose.Schema.Types.ObjectId) adheres to the principles of database normalization. This avoids data duplication and reduces the risk of inconsistencies. 
+
+*Relationships*: Using mongoose.Schema.Types.ObjectId allows us to establish relationships between user data and user profile data, making it easier to query and maintain related information. Relationship Entity Diagram available [here](https://drive.google.com/file/d/1H8bT9C_YzoMXLujSi6zfB4RY8jNbicH2/view?usp=sharing) and Schema (formatted for Node/Mongoose) is [here](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/Schemas).
+
+*Flexibility*: The schema design allows us to add or remove fields specific to user profile data without affecting the user data schema. This flexibility is crucial as user profiles may evolve over time.
+
+*Data Integrity*: The use of required and type constraints in the schemas ensures that essential data fields are present and of the correct data type.
+
+*Scalability*: The schema design, based on UUIDs for various entities such as “User”, "Series," and "Episode," facilitates scalability, as UUIDs are unique across distributed systems.
+
+**Consequences**
+
+
+The chosen architectural decision of using separate "UserID" and "UserProfile" schemas in MongoDB provides a robust foundation for user management and user profile functionalities in our web application. This design ensures data consistency, flexibility, and scalability, allowing us to easily adapt to future changes and feature additions. Additionally, it promotes modularity and maintainability, enabling the development team to work efficiently on different aspects of the user-related data. However, it requires careful consideration when querying and updating data to maintain the integrity of relationships between the two schemas. Regular schema reviews and updates are essential to keep the data model aligned with the evolving requirements of the application.
