@@ -364,7 +364,7 @@ The heavily notated ERD:
 
 The chosen architectural decision of using separate "UserID" and "UserProfile" schemas in MongoDB provides a robust foundation for user management and user profile functionalities in our web application. This design ensures data consistency, flexibility, and scalability, allowing us to easily adapt to future changes and feature additions. Additionally, it promotes modularity and maintainability, enabling the development team to work efficiently on different aspects of the user-related data. However, it requires careful consideration when querying and updating data to maintain the integrity of relationships between the two schemas. Regular schema reviews and updates are essential to keep the data model aligned with the evolving requirements of the application.
 
-## ADR-19 Microservices Needed
+## ADR-19 Microservices Needed - CURRENT
 
 [GRFTBE-22](https://dundermifflindevs.atlassian.net/browse/GRFTBE-22)
 
@@ -374,16 +374,37 @@ As we have determined we will be using microservices to build our app, we need t
 
 **Decision**
 
+### Controller Service:
+
+- Provides a gateway for client applications to interact with the microservices.
+- Handles API composition, authentication, and routing.
+
+[Link to repo](https://github.com/Dunder-Mifflin-Devs/WaWController)
+
+
+### Authentication and Authorization Service:
+
+- Provides centralized authentication and authorization functionality for all microservices.
+- Ensures secure access to various parts of the application.
+
+[Link to repo](https://github.com/Dunder-Mifflin-Devs/WaWAuth)
+
+
 ### User Management Service:
 
 - Handles user registration, authentication, and authorization.
 - Manages user profiles, settings, and preferences.
 
+[Link to repo](https://github.com/Dunder-Mifflin-Devs/WaWuserManagementService)
+
+
 ### Media Service:
 
-- Manages the collection of TV shows and movies that can be reached by our app. 
+- Manages the collection of TV shows that can be reached by our app. 
 - Provides search and filtering capabilities for users to discover other media properties.
-- Allows for adding new properties and updating existing ones.
+
+
+[Link to repo](https://github.com/Dunder-Mifflin-Devs/MediaService)
 
 
 ### Review and Rating Service:
@@ -391,6 +412,18 @@ As we have determined we will be using microservices to build our app, we need t
 - Enables users to leave reviews and ratings for media properties they've watched.
 - Handles the calculation of overall ratings and aggregates user reviews.
 
+[Link to repo](https://github.com/Dunder-Mifflin-Devs/ReviewRatingsService)
+
+
+### Search and Discovery Service:
+
+- Provides advanced search capabilities across the entire platform.
+- Enables users to find shows, actors, producers, directors, genres, and other users.
+
+[Link to repo](https://github.com/Dunder-Mifflin-Devs/WaWSearch)
+
+
+### *Future iterations may include:*
 
 ### Recommendation Service:
 
@@ -398,48 +431,40 @@ As we have determined we will be using microservices to build our app, we need t
 - Can use collaborative filtering or machine learning algorithms to suggest new media.
 - Can use friends watched properties to provide recommendations.
 
-### Watching Progress Service:
+
+### Watch Progress Service:
 
 - Tracks users' watch progress for each TV show.
 - Allows users to mark media as watched, watching, or want-to-watch.
+
 
 ### Social Network Service:
 
 - Facilitates connections between users, allowing them to follow and interact with each other's watching activities.
 - Provides features like commenting on reviews, sharing lists, and sending messages.
 
+
 ### Notifications Service:
 
 - Sends notifications to users about new show releases, recommendations, comments, and other relevant activities.
 
-### Search and Discovery Service:
-
-Provides advanced search capabilities across the entire platform.
-Enables users to find shows, actors, producers, directors, genres, and other users.
 
 ### Messaging Service:
 
 - Handles real-time messaging between users, allowing them to communicate directly.
+
 
 ### Analytics and Monitoring Service:
 
 - Collects and analyzes user interaction data to gain insights into user behavior and app usage.
 - Monitors the health and performance of the microservices.
 
+
 ### Content Management Service:
 
 - Manages static content, blog posts, news, or other textual information.
 Can be used for creating editorial content related to media.
 
-### Authentication and Authorization Service:
-
-- Provides centralized authentication and authorization functionality for all microservices.
-- Ensures secure access to various parts of the application.
-
-### Gateway/API Service:
-
-- Acts as a single entry point for client applications to interact with the microservices.
-- Handles API composition, authentication, and routing.
 
 **Consequences**
 The services I have chosen should enable us to spin our MVP up very quickly, but also gives up room to break them up further.
