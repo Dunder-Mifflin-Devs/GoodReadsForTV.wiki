@@ -473,7 +473,7 @@ The services I have chosen should enable us to spin our MVP up very quickly, but
 
 **Context**
 
-In order to build our application, we need a database structure. This ADR documents the schema for the User, Profile, Series, Episodes and Reviews as we are using them in Mongoose / MongoDB. For further context please see [ADR 18](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/ADRs#adr18---user-and-user-profile-schemas-in-mongoosemongodb---current)
+In order to build our application, we need a database structure. This ADR documents the schema for the User, Profile, Series, Episodes and Reviews as we are using them in Mongoose / MongoDB. For further context please see [ADR 18](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/wiki/ADRs#adr18---user-and-user-profile-schemas-in-mongoosemongodb)
 
 **Decision**
 
