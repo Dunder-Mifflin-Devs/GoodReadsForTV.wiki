@@ -495,3 +495,38 @@ We will use two separate MongoDB schemas named "User" and "Profile" to store use
 
 
 The chosen architectural decision of using separate "UserID" and "UserProfile" schemas in MongoDB provides a robust foundation for user management and user profile functionalities in our web application. This design ensures data consistency, flexibility, and scalability, allowing us to easily adapt to future changes and feature additions. Additionally, it promotes modularity and maintainability, enabling the development team to work efficiently on different aspects of the user-related data. However, it requires careful consideration when querying and updating data to maintain the integrity of relationships between the two schemas. Regular schema reviews and updates are essential to keep the data model aligned with the evolving requirements of the application.
+
+# ADR21 - Rating and Review Design Decisions - CURRENT
+
+## Context
+
+This ADR is the culmination of multiple brainstorming and decision-making sessions related to the design of the Rating and Review (R&R) feature. The primary objective of this documentation is to establish a comprehensive guide that will serve as the cornerstone for shaping the flow and functionality of our services, as it plays a pivotal role in the overall project.
+
+## Decision
+
+After thorough deliberation, the following decisions have been reached:
+
+1. **Backend Controller Integration**: The R&R service will be seamlessly integrated into the backend controller application. This strategic placement positions it in close proximity to the yet-to-be-defined Friends service and ensures smooth access to essential components such as user management, show data, API integration, and, in the future, the movies service.
+
+2. **Rating Mechanism**: The chosen approach for rating aggregation will involve using whole numbers. These whole number ratings will aggregate into single decimal returns. This decision aligns with our visual style and simplifies user interactions, both on the front-end and back-end.
+
+3. **IMDBid Utilization**: To enhance continuity and user-friendliness, we have opted to utilize IMDBids (IMDB identifiers) rather than our internal DBids (Database identifiers). This choice streamlines data management and promotes ease of use across various services.
+
+## Consequences
+
+The decisions outlined above carry significant consequences, as follows:
+
+- **Integration with Other Services**: Placing the R&R service between the controller and other services has been necessitated by its extensive reliance on various components. Given its integral role, it is anticipated that this service will experience the highest volume of usage within our project.
+
+- **Rating Format**: The adoption of whole number ratings is a deliberate choice to maintain a consistent visual style and simplify user interactions. This format will be user-friendly and intuitive, catering to both front-end and back-end needs.
+
+In summary, these decisions have been made with careful consideration of their impact on the overall project. They provide a clear direction for the development and implementation of the Rating and Review feature, ensuring its seamless integration with other services and an optimal user experience.
+
+
+![image](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/assets/1313712/027e1f77-1a32-487c-9cb7-743d08f2a3ef)
+
+    
+
+
+
+
