@@ -525,6 +525,45 @@ In summary, these decisions have been made with careful consideration of their i
 
 ![image](https://github.com/Dunder-Mifflin-Devs/GoodReadsForTV/assets/1313712/027e1f77-1a32-487c-9cb7-743d08f2a3ef)
 
+# ADR22 - Choice of HTTP Request Library - CURRENT
+
+## Context
+
+We are developing a monolithic web application that includes a React frontend and a Node.js backend. The application's primary purpose is to interact with a TV show database, facilitating CRUD operations and user interactions. We need to decide on the HTTP request library to use for making requests between the frontend and the backend.
+
+## Decision
+
+After careful consideration and evaluation of available options, we have decided to use Axios as our HTTP request library for the following reasons:
+
+1. Familiarity and Community Support: Axios is a widely-used and well-documented library for making HTTP requests in both React and Node.js. Many team members are already familiar with Axios, which reduces the learning curve and streamlines development.
+
+2. Versatility and Consistency: Axios provides a consistent and straightforward API for sending requests and handling responses. This consistency simplifies development and maintenance across frontend and backend components.
+
+3. Promise-Based: Axios is promise-based, which aligns well with modern JavaScript and async/await patterns. This makes it easy to handle asynchronous operations and manage complex workflows in our application.
+
+4. Cross-Origin Requests: Axios handles cross-origin requests and CORS (Cross-Origin Resource Sharing) effectively, ensuring that our frontend can communicate securely with the backend, even when hosted on different domains.
+
+5. Configuration and Customization: Axios offers extensive configuration options, allowing us to set default headers, timeouts, and other request parameters. This flexibility enables us to tailor requests to our specific needs.
+
+## Alternatives Considered
+
+While Axios is our chosen library, we considered the following alternatives:
+
+Fetch API: We evaluated the native Fetch API, which is lightweight and built into modern browsers. However, we decided against it because it lacks some of the convenience and features provided by Axios.
+
+Superagent: Superagent is another viable option with a simple API for HTTP requests. Although it offers features like query parameters and request timeouts, we believe Axios provides a more comprehensive and consistent solution for our needs.
+
+## Consequences
+
+By selecting Axios as our HTTP request library, we anticipate the following benefits:
+
+Improved development efficiency due to the familiarity of the library among team members.
+Enhanced maintainability and consistency in managing HTTP requests.
+Reliable handling of cross-origin requests and robust customization options.
+However, we acknowledge that Axios introduces a small dependency to our project, which we consider an acceptable trade-off for the advantages it offers.
+
+In summary, this decision has been made with careful consideration of its impact on the overall project. It provides a clear rationale for the decision and serves as a reference for team members and contributors involved in the project.
+
     
 
 
