@@ -601,20 +601,20 @@ After evaluating multiple of the options available, we have decided to use the R
 
 By selecting Render, it will allow a quick deployment for continued development and public use of the application. It will also allow easy upgrading for future use and implementation of continuous integration. The benefits of Render allow for easy development and continuous deployment with minimal input necessary when restructuring the project.
 
-#ADR25  Implementing Secondary Confirmation for User Profile Deletion
+##ADR25  Implementing Secondary Confirmation for User Profile Deletion
 
-##Context:
+**Context:**
 In our current system, users can delete their profiles immediately upon request. This poses risks of accidental deletions or malicious activities. To enhance security and prevent unintended consequences, a more robust method is required for profile deletion.
 
-##Decision:
+**Decision:**
 We have decided to implement a secondary confirmation process for user profile deletion. This process will require users to re-enter specific information (username and password) upon requesting account deletion. This ensures the request is intentional and authenticated.
 
-##Consequences:
+**Consequences:**
 
-*Enhanced Security: By requiring username and password, we reduce the risk of unauthorized deletions.
-*Prevention of Accidental Deletion: The additional step acts as a safeguard against unintended deletions by the user.
-*User Accountability: Users are made more aware of their actions due to the additional confirmation step.
-*Potential User Inconvenience: This method may introduce a minor inconvenience for users, but this is outweighed by the security benefits.
-*Technical Implementation: Additional backend logic and frontend UI elements will be required to handle this process.
-*This decision aligns with our commitment to user security and data integrity, even at the cost of minor additional complexity in the user experience.
+-Enhanced Security: By requiring username and password, we reduce the risk of unauthorized deletions.
+-Prevention of Accidental Deletion: The additional step acts as a safeguard against unintended deletions by the user.
+-User Accountability: Users are made more aware of their actions due to the additional confirmation step.
+-Potential User Inconvenience: This method may introduce a minor inconvenience for users, but this is outweighed by the security benefits.
+-Technical Implementation: Additional backend logic and frontend UI elements will be required to handle this process.
+-This decision aligns with our commitment to user security and data integrity, even at the cost of minor additional complexity in the user experience.
 
