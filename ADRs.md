@@ -612,9 +612,14 @@ We have decided to implement a secondary confirmation process for user profile d
 **Consequences:**
 
 -Enhanced Security: By requiring username and password, we reduce the risk of unauthorized deletions.
+
 -Prevention of Accidental Deletion: The additional step acts as a safeguard against unintended deletions by the user.
+
 -User Accountability: Users are made more aware of their actions due to the additional confirmation step.
+
 -Potential User Inconvenience: This method may introduce a minor inconvenience for users, but this is outweighed by the security benefits.
+
 -Technical Implementation: Additional backend logic and frontend UI elements will be required to handle this process.
+
 -This decision aligns with our commitment to user security and data integrity, even at the cost of minor additional complexity in the user experience.
 
