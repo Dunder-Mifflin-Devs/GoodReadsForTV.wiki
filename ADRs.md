@@ -601,7 +601,7 @@ After evaluating multiple of the options available, we have decided to use the R
 
 By selecting Render, it will allow a quick deployment for continued development and public use of the application. It will also allow easy upgrading for future use and implementation of continuous integration. The benefits of Render allow for easy development and continuous deployment with minimal input necessary when restructuring the project.
 
-##ADR25  Implementing Secondary Confirmation for User Profile Deletion
+## ADR25  Implementing Secondary Confirmation for User Profile Deletion
 
 **Context:**
 In our current system, users can delete their profiles immediately upon request. This poses risks of accidental deletions or malicious activities. To enhance security and prevent unintended consequences, a more robust method is required for profile deletion.
