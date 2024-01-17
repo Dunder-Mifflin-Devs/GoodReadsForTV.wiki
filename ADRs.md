@@ -584,12 +584,12 @@ Improved development efficiency due to prebuilt examples that match various caro
 
 In summary, this decision has been made after careful consideration of its impact on the overall project. It provides a clear rationale for the decision and serves as a reference for team members and contributors involved in the project.
 
-# ADR24- Choice of Backend Deployment-CURRENT
+**# ADR24- Choice of Backend Deployment-CURRENT**
 
-## Context
+**## Context**
 In order to have the backend available for public use and the release of the application, it is necessary to find a service to host the backend on. There are many options to consider, but it is necessary to find a service that allows the many functions that is needed for a low cost.
 
-## Decision
+**## Decision**
 After evaluating multiple of the options available, we have decided to use the Render service (https://render.com/) for the benefits listed:
 
 * _Low Cost_: It allows hosting of web services for free with the drawback of requiring a brief moment to spin up the service after a period of not being used. It also can be upgraded for $7 a month to remove that problem when prepared for full release.
@@ -597,7 +597,7 @@ After evaluating multiple of the options available, we have decided to use the R
 * _Separate Secrets_: It allows the replacement of the .env file when deployed to allow common .env files for development and a private .env for deployment.
 * _Automatic Testing_: It allows the use of Cron Jobs to automatically perform E2E and unit testing after a set interval of time on the main branch.
 
-## Consequences
+**## Consequences**
 
 By selecting Render, it will allow a quick deployment for continued development and public use of the application. It will also allow easy upgrading for future use and implementation of continuous integration. The benefits of Render allow for easy development and continuous deployment with minimal input necessary when restructuring the project.
 
